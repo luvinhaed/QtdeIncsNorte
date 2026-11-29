@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:11:41",
+  "updated_at": "2026-11-28T22:28:25",
   "categories": [
     "INHUÇU",
     "TIANGUÁ",
@@ -20,8 +20,8 @@
       "name": "MT RAMAL",
       "data": [
         0,
-        1,
-        1,
+        0,
+        0,
         1
       ]
     },
@@ -30,12 +30,12 @@
       "data": [
         6,
         4,
-        16,
-        6
+        15,
+        5
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-11-28T22:11:41"
+  "last_success_at": "2026-11-28T22:28:25"
 }
