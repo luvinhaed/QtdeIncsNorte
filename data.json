@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-11-29T06:16:58",
+  "updated_at": "2026-11-29T06:33:42",
   "categories": [
+    "TIANGUÁ",
     "SOBRAL",
     "CAMOCIM"
   ],
@@ -8,6 +9,7 @@
     {
       "name": "MT TRONCO",
       "data": [
+        0,
         1,
         0
       ]
@@ -15,19 +17,21 @@
     {
       "name": "MT RAMAL",
       "data": [
-        1,
+        0,
+        0,
         1
       ]
     },
     {
       "name": "BT",
       "data": [
-        3,
+        1,
+        4,
         4
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-11-29T06:16:58"
+  "last_success_at": "2026-11-29T06:33:42"
 }
