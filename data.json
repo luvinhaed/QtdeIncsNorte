@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:36:34",
+  "updated_at": "2026-11-29T04:53:18",
   "categories": [
     "INHUÇU",
     "SOBRAL",
@@ -19,7 +19,7 @@
       "data": [
         0,
         0,
-        1
+        2
       ]
     },
     {
@@ -33,5 +33,5 @@
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-11-29T04:36:34"
+  "last_success_at": "2026-11-29T04:53:18"
 }
