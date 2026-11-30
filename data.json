@@ -1,26 +1,23 @@
 {
-  "updated_at": "2026-11-30T03:28:43",
+  "updated_at": "2026-11-30T03:45:26",
   "categories": [
-    "SOBRAL",
     "CAMOCIM"
   ],
   "series": [
     {
       "name": "MT RAMAL",
       "data": [
-        0,
         1
       ]
     },
     {
       "name": "BT",
       "data": [
-        2,
         7
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-11-30T03:28:43"
+  "last_success_at": "2026-11-30T03:45:26"
 }
