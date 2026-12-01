@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:57:50",
+  "updated_at": "2026-12-01T05:50:05",
   "categories": [
     "TIANGUÁ",
     "SOBRAL",
@@ -26,12 +26,12 @@
       "name": "BT",
       "data": [
         6,
-        9,
-        11
+        6,
+        10
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-01T04:57:50"
+  "last_success_at": "2026-12-01T05:50:05"
 }
