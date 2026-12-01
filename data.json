@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:36:40",
+  "updated_at": "2026-12-01T19:53:25",
   "categories": [
     "INHUÇU",
     "TIANGUÁ",
@@ -7,15 +7,6 @@
     "CAMOCIM"
   ],
   "series": [
-    {
-      "name": "MT TRONCO",
-      "data": [
-        0,
-        1,
-        1,
-        0
-      ]
-    },
     {
       "name": "MT RAMAL",
       "data": [
@@ -30,12 +21,12 @@
       "data": [
         3,
         35,
-        26,
-        17
+        25,
+        15
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-01T19:36:40"
+  "last_success_at": "2026-12-01T19:53:25"
 }
