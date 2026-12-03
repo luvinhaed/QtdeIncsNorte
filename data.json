@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:04:36",
+  "updated_at": "2026-12-03T12:21:21",
   "categories": [
     "INHUÇU",
     "TIANGUÁ",
@@ -8,16 +8,25 @@
   ],
   "series": [
     {
+      "name": "MT TRONCO",
+      "data": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
       "name": "BT",
       "data": [
-        4,
-        16,
-        47,
-        12
+        5,
+        15,
+        40,
+        14
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-03T12:04:36"
+  "last_success_at": "2026-12-03T12:21:21"
 }
