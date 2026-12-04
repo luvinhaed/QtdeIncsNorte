@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:07:07",
+  "updated_at": "2026-12-04T06:23:51",
   "categories": [
     "SOBRAL",
     "CAMOCIM"
@@ -15,12 +15,12 @@
     {
       "name": "BT",
       "data": [
-        6,
-        12
+        4,
+        13
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-04T06:07:07"
+  "last_success_at": "2026-12-04T06:23:51"
 }
