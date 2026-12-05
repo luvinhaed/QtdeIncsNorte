@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:46:05",
+  "updated_at": "2026-12-05T03:02:49",
   "categories": [
     "SOBRAL",
     "CAMOCIM"
@@ -9,18 +9,18 @@
       "name": "MT TRONCO",
       "data": [
         0,
-        2
+        1
       ]
     },
     {
       "name": "BT",
       "data": [
-        8,
-        17
+        6,
+        16
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-05T02:46:05"
+  "last_success_at": "2026-12-05T03:02:49"
 }
