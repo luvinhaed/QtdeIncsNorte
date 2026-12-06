@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:06:53",
+  "updated_at": "2026-12-06T06:23:37",
   "categories": [
     "TIANGUÁ",
     "SOBRAL",
@@ -7,19 +7,11 @@
   ],
   "series": [
     {
-      "name": "MT TRONCO",
-      "data": [
-        0,
-        0,
-        1
-      ]
-    },
-    {
       "name": "MT RAMAL",
       "data": [
         1,
-        1,
-        1
+        0,
+        2
       ]
     },
     {
@@ -27,11 +19,11 @@
       "data": [
         0,
         7,
-        13
+        14
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-06T06:06:53"
+  "last_success_at": "2026-12-06T06:23:37"
 }
