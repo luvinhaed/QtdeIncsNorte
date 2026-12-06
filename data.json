@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:41:50",
+  "updated_at": "2026-12-05T23:58:35",
   "categories": [
     "TIANGUÁ",
     "SOBRAL",
@@ -9,7 +9,7 @@
     {
       "name": "MT RAMAL",
       "data": [
-        0,
+        1,
         0,
         1
       ]
@@ -17,13 +17,13 @@
     {
       "name": "BT",
       "data": [
-        7,
-        30,
-        21
+        5,
+        32,
+        20
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-05T23:41:50"
+  "last_success_at": "2026-12-05T23:58:35"
 }
