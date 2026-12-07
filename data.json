@@ -1,26 +1,23 @@
 {
-  "updated_at": "2026-12-07T05:16:30",
+  "updated_at": "2026-12-07T05:33:14",
   "categories": [
-    "INHUÇU",
     "SOBRAL"
   ],
   "series": [
     {
       "name": "MT RAMAL",
       "data": [
-        0,
         1
       ]
     },
     {
       "name": "BT",
       "data": [
-        1,
         1
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-07T05:16:30"
+  "last_success_at": "2026-12-07T05:33:14"
 }
