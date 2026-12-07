@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-07T02:29:05",
+  "updated_at": "2026-12-07T02:45:49",
   "categories": [
-    "SOBRAL",
-    "CAMOCIM"
+    "INHUÇU",
+    "SOBRAL"
   ],
   "series": [
     {
       "name": "MT TRONCO",
       "data": [
-        1,
-        0
+        0,
+        1
       ]
     },
     {
       "name": "MT RAMAL",
       "data": [
-        1,
-        0
+        0,
+        1
       ]
     },
     {
       "name": "BT",
       "data": [
-        0,
-        1
+        1,
+        0
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-07T02:29:05"
+  "last_success_at": "2026-12-07T02:45:49"
 }
