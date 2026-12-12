@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-12T20:22:16",
+  "updated_at": "2026-12-12T20:39:01",
   "categories": [
     "INHUÇU",
+    "TIANGUÁ",
     "SOBRAL",
     "CAMOCIM"
   ],
@@ -10,20 +11,22 @@
       "name": "MT RAMAL",
       "data": [
         0,
-        2,
+        0,
+        1,
         0
       ]
     },
     {
       "name": "BT",
       "data": [
-        7,
-        22,
+        5,
+        2,
+        21,
         3
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-12T20:22:16"
+  "last_success_at": "2026-12-12T20:39:01"
 }
