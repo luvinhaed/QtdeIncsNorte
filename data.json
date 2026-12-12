@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:23:44",
+  "updated_at": "2026-12-12T13:40:28",
   "categories": [
     "INHUÇU",
     "TIANGUÁ",
@@ -19,14 +19,14 @@
     {
       "name": "BT",
       "data": [
-        4,
-        4,
-        7,
-        17
+        3,
+        3,
+        9,
+        14
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-12T13:23:44"
+  "last_success_at": "2026-12-12T13:40:28"
 }
