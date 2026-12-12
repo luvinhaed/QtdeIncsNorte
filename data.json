@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-12T06:08:26",
+  "updated_at": "2026-12-12T06:25:10",
   "categories": [
+    "TIANGUÁ",
     "SOBRAL",
     "CAMOCIM"
   ],
@@ -8,12 +9,13 @@
     {
       "name": "BT",
       "data": [
+        1,
         4,
-        12
+        13
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-12T06:08:26"
+  "last_success_at": "2026-12-12T06:25:10"
 }
