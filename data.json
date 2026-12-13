@@ -1,23 +1,19 @@
 {
-  "updated_at": "2026-12-13T01:40:20",
+  "updated_at": "2026-12-13T01:57:05",
   "categories": [
     "INHUÇU",
-    "TIANGUÁ",
-    "SOBRAL",
-    "CAMOCIM"
+    "SOBRAL"
   ],
   "series": [
     {
       "name": "BT",
       "data": [
         2,
-        2,
-        8,
-        1
+        8
       ]
     }
   ],
   "status": "ok",
   "error_message": null,
-  "last_success_at": "2026-12-13T01:40:20"
+  "last_success_at": "2026-12-13T01:57:05"
 }
